@@ -5,92 +5,206 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MySociety — Privacy Policy &amp; Account Deletion</title>
   <style>
+    :root {
+      --brand: #5b2eff;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --bg: #fafafa;
+      --card: #ffffff;
+      --tint: #f5f3ff;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 820px;
       margin: 40px auto;
       padding: 0 20px;
-      line-height: 1.65;
-      color: #18181b;
-      background: #fafafa;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
     }
     .card {
-      background: #ffffff;
-      border: 1px solid #e4e4e7;
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 28px;
+      padding: 32px;
       margin-bottom: 24px;
     }
-    h1 { color: #5b2eff; margin-top: 0; }
-    h2 { color: #18181b; margin-top: 24px; }
-    .meta { color: #6b7280; font-size: 14px; }
-    .highlight {
-      background: #f5f3ff;
-      border-left: 4px solid #5b2eff;
-      padding: 12px 16px;
-      border-radius: 6px;
+    h1 {
+      color: var(--brand);
+      font-size: 26px;
+      margin-top: 0;
+      margin-bottom: 6px;
     }
-    a { color: #5b2eff; }
+    h2 {
+      color: var(--text);
+      font-size: 17px;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    p, li { font-size: 15px; color: var(--text); }
+    .meta { color: var(--muted); font-size: 13px; margin-top: 0; margin-bottom: 20px; }
+    .callout {
+      background: var(--tint);
+      border-left: 4px solid var(--brand);
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+    a { color: var(--brand); }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 12px;
+      margin-bottom: 32px;
+    }
   </style>
 </head>
 <body>
 
-  <div class="card" id="privacy">
-    <h1>MySociety — Privacy Policy</h1>
-    <p class="meta">Last updated: December 2026</p>
+  <main class="card" id="privacy">
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Application:</strong> MySociety &nbsp;|&nbsp;
+      <strong>Effective Date:</strong> December 9, 2026 &nbsp;|&nbsp;
+      <strong>Controller:</strong> [Developer / Entity Name]
+    </p>
+
     <p>
-      <strong>MySociety</strong> connects verified neighbors inside
-      <em>Assetz Canvas and Cove Phase 1 &amp; Phase 2</em> for homemade meal sharing.
-      This policy explains what information we collect, how it is used, and how you can delete your account and data.
+      This Privacy Policy describes how <strong>MySociety</strong> (&ldquo;the Application&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;)
+      collects, uses, discloses, and safeguards personal information when you use our mobile application and related services.
+      MySociety enables verified members of participating residential communities to publish home-prepared food listings,
+      express interest in dishes, and coordinate self-pickup orders.
+    </p>
+    <p>
+      By creating an account or using the Application, you acknowledge that you have read and understood this Privacy Policy.
     </p>
 
     <h2>1. Information We Collect</h2>
     <ul>
-      <li><strong>Account &amp; Profile Details:</strong> Full name, flat number (Block A–D), phone number, and WhatsApp number.</li>
-      <li><strong>Location (Optional):</strong> Approximate/GPS location only when you tap <em>Check Location</em> to detect Phase 1 or Phase 2.</li>
-      <li><strong>User Content:</strong> Dish photos, dish descriptions, and kitchen banner images you choose to upload.</li>
-      <li><strong>Device Notification Token:</strong> Firebase Cloud Messaging (FCM) token used solely to deliver order and dish interest notifications.</li>
+      <li>
+        <strong>Account &amp; Profile Information:</strong> Full name, residential unit/flat identifier, residential community selection,
+        phone number, WhatsApp contact number, optional kitchen display name, and authentication credentials (stored securely via hashed authentication).
+      </li>
+      <li>
+        <strong>Location Information (Optional &amp; User-Initiated):</strong> Approximate or precise device location, accessed solely when you explicitly
+        select the <em>Check Location</em> feature to identify an eligible residential community. We do not track your location continuously in the background.
+      </li>
+      <li>
+        <strong>User-Generated Content &amp; Transaction Records:</strong> Dish titles, descriptions, dietary indicators, pricing, pickup windows,
+        order quantities, pickup verification PINs, interest notes, and optional dish or kitchen photographs uploaded from your device.
+      </li>
+      <li>
+        <strong>Device &amp; Notification Identifiers:</strong> Firebase Cloud Messaging (FCM) device registration tokens used exclusively to deliver
+        transactional push notifications regarding orders, status updates, and dish interest inquiries.
+      </li>
     </ul>
 
-    <h2>2. How We Use Your Data</h2>
+    <h2>2. Purpose &amp; Legal Basis of Processing</h2>
+    <p>We process your personal information strictly for legitimate operational purposes and with your consent, including to:</p>
     <ul>
-      <li>To display your kitchen/dishes and coordinate self-pickup orders and interest inquiries with neighbors in your selected society phase.</li>
-      <li>To send real-time order status updates and dish interest alerts.</li>
-      <li>We <strong>do not sell</strong> your personal data and we <strong>do not display third-party ads</strong>.</li>
+      <li>Authenticate your identity and restrict community visibility to your selected residential community.</li>
+      <li>Display active dish listings, home kitchens, and pickup schedules to fellow community members.</li>
+      <li>Facilitate peer-to-peer order placement, seller approval, pickup PIN verification, and direct neighbor-to-neighbor coordination via phone or WhatsApp.</li>
+      <li>Deliver real-time order lifecycle notifications and dish inquiry alerts.</li>
+      <li>Maintain platform integrity, prevent abuse, and comply with applicable legal obligations.</li>
     </ul>
 
-    <h2>3. Data Storage &amp; Security</h2>
+    <h2>3. Data Sharing &amp; Third-Party Service Providers</h2>
     <p>
-      All data is transmitted over encrypted HTTPS connections and stored securely using Supabase and Firebase Cloud Messaging.
+      We <strong>do not sell, rent, or trade</strong> your personal information to third parties, and the Application does <strong>not</strong> display third-party behavioral advertising.
+      Personal data is shared only in the following limited circumstances:
     </p>
-  </div>
+    <ul>
+      <li>
+        <strong>Community Visibility:</strong> Your name, unit/flat identifier, and contact number (where applicable to a kitchen listing, order, or inquiry)
+        are visible to relevant counterparties within your selected residential community solely to fulfill meal sharing and self-pickup coordination.
+      </li>
+      <li>
+        <strong>Infrastructure &amp; Messaging Subprocessors:</strong> We use <strong>Supabase</strong> (authentication, PostgreSQL database, and media storage)
+        and <strong>Google Firebase Cloud Messaging</strong> (push notification delivery). These providers process data solely on our behalf under industry-standard security controls.
+      </li>
+      <li>
+        <strong>Legal Compliance:</strong> Where required by applicable law, court order, or valid governmental request.
+      </li>
+    </ul>
 
-  <div class="card" id="delete-account">
-    <h1>Account &amp; Data Deletion</h1>
-    <p>You can permanently delete your MySociety account and all associated data in two ways:</p>
+    <h2>4. Data Security &amp; Retention</h2>
+    <p>
+      All network communications between the Application and backend services are encrypted in transit using HTTPS/TLS.
+      Access to database records and uploaded images is governed by authenticated role-based access controls.
+    </p>
+    <p>
+      We retain your personal information only for as long as your account remains active or as necessary to provide our services
+      and resolve disputes. When you delete your account, your personal profile and associated records are permanently removed as described below.
+    </p>
 
-    <div class="highlight">
-      <strong>Option 1: Delete Directly Inside the App (Instant)</strong>
+    <h2>5. Children&rsquo;s Privacy</h2>
+    <p>
+      The Application is not intended for or directed to individuals under the age of 18. We do not knowingly collect personal information from minors.
+      If you believe a minor has provided personal data to us, please contact us so that we can promptly delete such information.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect operational, legal, or regulatory changes.
+      Any updates will be posted on this page with a revised &ldquo;Effective Date.&rdquo; Continued use of the Application after an update constitutes acceptance of the revised policy.
+    </p>
+  </main>
+
+  <section class="card" id="delete-account">
+    <h1>Account &amp; Data Deletion Policy</h1>
+    <p>
+      You have the right to request permanent deletion of your MySociety account and all associated personal data at any time.
+    </p>
+
+    <div class="callout">
+      <strong>Method 1: Instant In-App Account Deletion (Recommended)</strong>
       <ol>
-        <li>Open the <strong>MySociety</strong> app and sign in.</li>
+        <li>Open the <strong>MySociety</strong> mobile application and sign in to your account.</li>
         <li>Tap the <strong>Account / Logout icon</strong> in the top-right corner of the Home screen.</li>
-        <li>Tap <strong>Delete My Account</strong>, then confirm <strong>Delete Forever</strong>.</li>
+        <li>Select <strong>Delete My Account</strong> and confirm by tapping <strong>Delete Forever</strong>.</li>
       </ol>
+      <p style="margin-bottom:0;">
+        In-app deletion executes immediately and signs you out of the Application.
+      </p>
     </div>
 
-    <h2>Option 2: Request Deletion via Email (If You Uninstalled the App)</h2>
+    <h2>Method 2: Deletion Request via Email (If You Uninstalled the App)</h2>
     <p>
-      Send an email to <a href="mailto:[rahulsrivastava.12abes@gmail.com]">[rahulsrivastava.12abes@gmail.com]</a>
-      with the subject <strong>"Delete MySociety Account"</strong> and include your <strong>registered phone number</strong> and <strong>flat number</strong>.
-      We will verify and permanently delete your account within <strong>7 days</strong>.
+      If you no longer have the Application installed, you may request manual account deletion by emailing
+      <a href="mailto:[your-support-email@example.com]">[your-support-email@example.com]</a>
+      with the subject line <strong>&ldquo;MySociety Account Deletion Request&rdquo;</strong> and including your
+      <strong>registered phone number</strong> and <strong>unit/flat identifier</strong> for verification.
+      Verified requests are processed and permanently completed within <strong>7 business days</strong>.
     </p>
 
-    <h2>What Data Is Deleted</h2>
-    <p>
-      Deleting your account permanently removes your login credentials, user profile (name, flat number, phone/WhatsApp, FCM token),
-      kitchen details, dish listings, orders, and dish inquiries.
+    <h2>Scope of Data Deleted</h2>
+    <p>Upon completing an account deletion request, the following data is permanently erased from our active systems:</p>
+    <ul>
+      <li>Authentication credentials and device notification (FCM) tokens.</li>
+      <li>User profile data (full name, unit/flat identifier, phone number, and WhatsApp number).</li>
+      <li>Home kitchen profile details, published dish listings, order records, and dish interest inquiries associated with your account.</li>
+    </ul>
+    <p class="meta" style="margin-top:12px;">
+      Note: Certain minimal system logs or records required to be retained under applicable law may be kept solely for the legally mandated period before automatic purging.
     </p>
-  </div>
+
+    <h2>7. Contact Information</h2>
+    <p>
+      For any privacy inquiries, data access requests, or complaints regarding this Privacy Policy, please contact:<br />
+      <strong>[Developer / Entity Name]</strong><br />
+      Email: <a href="mailto:[your-support-email@example.com]">[your-support-email@example.com]</a>
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2026 [Developer / Entity Name]. All rights reserved.
+  </footer>
 
 </body>
 </html>
